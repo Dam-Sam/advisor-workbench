@@ -1,4 +1,3 @@
-import pandas as pd
 import streamlit as st
 
 from workbench import ai
@@ -41,19 +40,5 @@ with c:
     st.write("Drafts break explanations and client update notes. Python computes every number; outputs are "
              "checked for ungrounded figures and advice language, approved by a human, and logged.")
     st.page_link("views/ai_assistant.py", label="Open AI assistant", icon="🤖")
-
-st.divider()
-st.subheader("How this maps to the role")
-st.table(pd.DataFrame([
-    ("Design and maintain dashboards and analytical tools", "Portfolio page: book drift view, account drill-down, risk metrics"),
-    ("Re-engineer manual workflows; reduce operational risk; improve controls",
-     "Reconciliation page: daily rec that replaces a spreadsheet match, with tolerances, an exception queue and an audit trail"),
-    ("Trade lifecycle and reconciliation", "Trades move executed → allocated → confirmed → settled (T+1); in-flight trades are excluded from the match"),
-    ("Investment products: equities, fixed income, alternatives, pooled funds",
-     "Stocks, bond ETFs, a REIT ETF, index ETFs, and a balanced mutual fund with look-through allocation"),
-    ("Integrate AI; understand capabilities, limitations and risks",
-     "AI page: grounded drafting, number and advice checks, human approval, call cap, audit log, accuracy eval"),
-    ("Python, SQL, web apps, SDLC", "Python + DuckDB SQL + Streamlit; requirements doc, pytest suite, GitHub Actions CI"),
-], columns=["Posting asks for", "Where it shows up"]))
 
 st.caption("Synthetic accounts and custodian files; not investment advice. Source on GitHub.")
