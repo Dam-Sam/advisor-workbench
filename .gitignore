@@ -5,3 +5,4 @@ __pycache__/
 .streamlit/secrets.toml
 *.jsonl
 .DS_Store
+data/prices.csv
